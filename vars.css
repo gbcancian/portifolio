@@ -1,0 +1,33 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  --primary-gradient: linear-gradient(
+    115.69deg,
+    rgba(91, 173, 255, 1) 0%,
+    rgba(154, 51, 255, 1) 100%
+  );
+  --orange-gradient: linear-gradient(
+    180deg,
+    rgba(255, 134, 96, 1) 0%,
+    rgba(213, 73, 29, 1) 100%
+  );
+  --blue-gradient: linear-gradient(
+    180deg,
+    rgba(91, 173, 255, 1) 0%,
+    rgba(19, 115, 209, 1) 100%
+  );
+  --secondary-text: #c5c5c5;
+
+  /* Fonts */
+  /* Effects */
+}
+/* Figma Color Variables of your File */
+:root,
+[data-collection-1-mode="mode-1"] {
+  /* mode-1 */
+  --blue-gradient: #5badff;
+  --secondary-color: #8491a0;
+  --primary-color: #ffffff;
+  --card-color: #2a2a2a;
+  --background-color: #161513;
+}
